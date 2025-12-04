@@ -1,0 +1,161 @@
+    1  cd
+    2  pwd
+    3  ls
+    4  ps
+    5  top
+    6  du -xh ~
+    7  touch
+    8  vim eu.txt
+    9  ls
+   10  ls -R eu.txt
+   11  cat eu.txt
+   12  exit
+   13  exit!
+   14  exit
+   15  ls
+   16  exit
+   17  sudo apt update
+   18  sudo apt upgrade -y
+   19  sudo systemctl status apache2
+   20  sudo apt install apache2 -y
+   21  sudo systemctl status apache2
+   22  sudo systemctl start apache2
+   23  sudo systemctl enable apache2
+   24  ls -all
+   25  git
+   26  cd /var/www/html
+   27  ls -all
+   28  sudo vi index.html 
+   29  ls -all
+   30  git clone https://github.com/Josu-M/Project1.git
+   31  sudo git clone https://github.com/Josu-M/Project1.git
+   32  ls -all
+   33  pwd
+   34  ls
+   35  cat eu.txt
+   36  head -1
+   37  head -1 eu.txt
+   38  head -3 eu.txt
+   39  vim eu.txt
+   40  vi eu.txt
+   41  git clone 
+   42  clear
+   43  exit
+   44  ls -all
+   45  find ~ -name "eu.txt"
+   46  ls
+   47  vi eu.txt
+   48  cat eu.txt
+   49  clear
+   50  pwd
+   51  git remote add origin https://github.com/Josu-M/LI2025-Teste03.git
+   52  git add origin https://github.com/Josu-M/LI2025-Teste03.git
+   53  cd /C:
+   54  cd
+   55  git clone https://github.com/Josu-M/LI2025-Teste03.git
+   56  ls
+   57  cd LI2025-Teste03
+   58  ls
+   59  cd
+   60  cd -
+   61  dir A131953
+   62  mkdir A131953
+   63  ls
+   64  cd +
+   65  cd A131953
+   66  touch README.md
+   67  ls
+   68  vim README.md
+   69  cd ..
+   70  git add .
+   71  git commit -m "2ª tarefa concluída"
+   72  git config --global --edit
+   73  git commit --amend --reset-author
+   74  git config --global user.name "Josu-M"
+   75  git config --global user.email josuemarques@ua.pt
+   76  git commit --amend --reset-author
+   77  git commit -m "2ª tarefa concluída"
+   78  ls
+   79  git branch --unset-upstream
+   80  git commit -m "2ª tarefa concluída"
+   81  ls
+   82  git config --global user.email "josuemarques@ua.pt"
+   83  git config --global user.name "Josu-M"
+   84  git commit -m "2ª tarefa concluída"
+   85  git push origin main
+   86  git config --global credential.helper store
+   87  git push origin main
+   88  exit
+   89  ls
+   90  mkdir LI.T3
+   91  rmdir LI.T3
+   92  cd "C:\Users\josue\Desktop"
+   93  cd C
+   94  cd C:\Users\josue\Desktop
+   95  ls
+   96  cd LI2025-Teste03
+   97  ls
+   98  cd A131953
+   99  ls
+  100  cat README.md 
+  101  cd ..
+  102  git add .
+  103  git commit -m "2ª tarefa concluída"
+  104  git add .
+  105  git commit -m "2ª tarefa concluída"
+  106  git status
+  107  git add A131953/
+  108  git commit -m "2ª tarefa concluída"
+  109  git push origin main
+  110  rm A131953
+  111  rm /A131953
+  112  ls
+  113  cd .
+  114  ls
+  115  cd A131953
+  116  ls
+  117  rm README.md 
+  118  ls
+  119  cd ..
+  120  rmdir A131953
+  121  ls
+  122  mkdir A131953
+  123  cd A131953
+  124  echo "Teste de LI 2025/2026" > README.md
+  125  cd ..
+  126  git add .
+  127  git commit -m "2ª tarefa concluída"
+  128  git push origin main
+  129  cd A131953
+  130  git add .
+  131  git commit -m "2ª tarefa concluída
+  132  git commit -m "2ª tarefa concluída"
+  133  ls
+  134  cat README.md 
+  135  cd ..
+  136  git add .
+  137  git commit -m "2ª tarefa concluída"
+  138  git push origin main
+  139  git pull origin main
+  140  history > meusComandosAzure.txt
+  141  cat meusComandosAzure.txt
+  142  git add . && git commit -m "history azure" && git push origin main
+  143  exit
+  144  pwd
+  145  git clone https://github.com/Josu-M/LI2025-Teste04.git
+  146  cd LI2025-Teste04
+  147  mkdir js && css
+  148  ls
+  149  mkdir css
+  150  ls
+  151  cd js
+  152  touch script.js
+  153  vim script.js
+  154  cd ..
+  155  touch style.css
+  156  rm style.css
+  157  cd css
+  158  touch style.css
+  159  cd ..
+  160  pwd
+  161  history > cmdsTarefa2.txt
